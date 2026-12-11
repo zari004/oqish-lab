@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Xotira va diqqat bo‘yicha o‘zbek tilidagi interaktiv mini-kurs.">
+<title>O‘qish laboratoriyasi</title>
+<link rel="stylesheet" href="style.css">
+<script src="course.js" defer></script>
+</head>
+<body>
+<header><a class="brand" href="#">◉ O‘qish laboratoriyasi</a><nav aria-label="Asosiy menyu"><a href="#darslar">Darslar</a><a href="#mashq">Mashq</a><a href="#test">Test</a></nav></header>
+<main>
+<section class="hero">
+<div><p class="eyebrow">Xotira va diqqat</p><h1>O‘qiganingiz<br>yodingizda qolsin.</h1><p>Uchta qisqa darsda samarali o‘qish usullarini o‘rganing va ularni amalda sinab ko‘ring.</p><a class="button" href="#darslar">Kursni boshlash <span aria-hidden="true">↘</span></a></div>
+<div class="progress-card"><p>O‘quv jarayoni</p><strong id="progress-text">0 / 3 dars</strong><progress id="progress" value="0" max="3" aria-label="Tugatilgan darslar"></progress></div>
+</section>
+<section id="darslar"><h2>Qisqa darslar</h2><div id="lessons" class="lessons"></div></section>
+<section id="mashq" class="panel"><h2>So‘zlarni eslab qoling</h2><p>Uchta so‘zni o‘qing, yashiring va yodingizda qolganlarini yozing.</p><p class="words" id="words">Olma · Ko‘prik · Bulut</p><button id="toggle" type="button" aria-controls="words" aria-expanded="true">So‘zlarni yashirish</button>
+<form id="recall"><label for="answer">So‘zlarni vergul bilan ajrating</label><input id="answer" required placeholder="So‘zlarni yozing" autocomplete="off"><button type="submit" class="secondary">Tekshirish</button><p id="recall-result" role="status"></p></form></section>
+<section id="test" class="panel"><h2>Bilimingizni sinang</h2><p>Har bir savol uchun bitta javob tanlang.</p><form id="quiz"><div id="questions"></div><button type="submit">Natijani ko‘rish</button> <button class="secondary" type="reset">Qayta boshlash</button><p id="quiz-result" role="status"></p></form></section>
+</main><footer>O‘qish laboratoriyasi</footer>
+</body></html>
